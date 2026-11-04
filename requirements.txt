@@ -1,0 +1,11 @@
+-c requirements.lock
+fastapi==0.135.1
+httpx==0.28.1
+SQLAlchemy==2.0.45
+psycopg[binary]==3.3.3
+uvicorn==0.41.0
+alembic==1.18.4
+Django==5.2.18
+djangorestframework==3.18.3
+dj-database-url==3.1.2
+whitenoise==6.12.0

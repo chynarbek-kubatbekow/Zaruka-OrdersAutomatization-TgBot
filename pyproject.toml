@@ -1,0 +1,3 @@
+[tool.vercel]
+# Both manage.py and app.py exist; select the combined ASGI application explicitly.
+entrypoint = "app:app"
