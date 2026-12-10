@@ -9,3 +9,5 @@ Django==5.2.18
 djangorestframework==3.18.3
 dj-database-url==3.1.2
 whitenoise==6.12.0
+vercel-queue==0.11.2
+Telethon==1.46.0

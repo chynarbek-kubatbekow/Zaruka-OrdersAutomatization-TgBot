@@ -90,6 +90,8 @@ class Outbox(models.Model):
     status = models.CharField(max_length=20)
     attempts = models.IntegerField()
     available_at = models.DateTimeField()
+    expires_at = models.DateTimeField(null=True)
+    depends_on = models.CharField(max_length=32, null=True)
     created_at = models.DateTimeField()
 
     class Meta:
@@ -97,3 +99,46 @@ class Outbox(models.Model):
         db_table = "outbox"
         verbose_name = "Доставка"
         verbose_name_plural = "Доставка сообщений"
+
+
+class LeadCandidate(models.Model):
+    id = models.CharField(primary_key=True, max_length=64)
+    fingerprint = models.CharField(max_length=64, unique=True)
+    run_id = models.CharField(max_length=32)
+    source_id = models.CharField(max_length=64)
+    url = models.TextField()
+    title = models.TextField()
+    content = models.TextField()
+    published_at = models.DateTimeField(null=True, blank=True)
+    expires_at = models.DateTimeField()
+    status = models.CharField(max_length=20)
+    result = models.JSONField(null=True)
+    model_id = models.CharField(max_length=64, null=True)
+    record_id = models.CharField(max_length=64, null=True)
+    reply_available = models.BooleanField()
+    created_at = models.DateTimeField()
+
+    class Meta:
+        managed = False
+        db_table = "lead_candidates"
+        verbose_name = "Найденный заказ"
+        verbose_name_plural = "Найденные заказы и ручная проверка"
+
+
+class LeadSource(models.Model):
+    id = models.CharField(primary_key=True, max_length=64)
+    url = models.TextField()
+    domain = models.CharField(max_length=253)
+    status = models.CharField(max_length=20)
+    access_method = models.CharField(max_length=30)
+    last_seen_at = models.DateTimeField()
+    observations = models.IntegerField()
+    error_code = models.CharField(max_length=50, null=True)
+    checked_at = models.DateTimeField(null=True)
+    retry_at = models.DateTimeField(null=True)
+
+    class Meta:
+        managed = False
+        db_table = "lead_sources"
+        verbose_name = "Источник заказов"
+        verbose_name_plural = "Обнаруженные источники заказов"

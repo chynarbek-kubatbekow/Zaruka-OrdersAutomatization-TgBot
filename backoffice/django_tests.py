@@ -56,7 +56,7 @@ class BackofficeTests(TransactionTestCase):
     def test_anonymous_and_non_staff_cannot_read_data(self):
         for user in (None, self.regular):
             self.client.force_authenticate(user=user)
-            for route in ("bookings", "users", "payments", "payment-issues", "audit", "outbox"):
+            for route in ("bookings", "users", "payments", "payment-issues", "audit", "outbox", "leads", "lead-sources"):
                 self.assertEqual(self.client.get(f"/api/v1/{route}/").status_code, 403)
 
     def test_staff_needs_explicit_model_permission(self):
@@ -140,3 +140,37 @@ class BackofficeTests(TransactionTestCase):
             self.assertEqual(client.get("/admin/login/").status_code, 200)
             self.assertEqual(client.get("/static/admin/css/base.css").status_code, 200)
             self.assertEqual(client.get("/api/v1/bookings/").status_code, 403)
+
+    def test_manual_leads_and_source_registry_are_private_readonly(self):
+        from leads.models import Candidate, LeadRecord, SearchRun, SourceRecord
+        from orders_sender.models import now
+        record_id = "r" * 64
+        candidate_id = "c" * 64
+        with Session(self.engine) as db, db.begin():
+            run = SearchRun(id=uuid4().hex, slot=1, criteria="private requirements", config={}, chat_id=-10012345)
+            db.add(run)
+            db.flush()
+            db.add(LeadRecord(id=record_id, chat_id=-10012345, original_url="https://example.com/42",
+                normalized_text="Need garments", contacts=["@customer"], first_published_at=now()))
+            db.add(Candidate(id=candidate_id, fingerprint="f" * 64, run_id=run.id, record_id=record_id,
+                source_id="test", url="https://example.com/42", title="Manual review", content="Need garments",
+                published_at=now(), expires_at=now(), status="manual", result={"lead_class": "C"}))
+            db.add(SourceRecord(id="s" * 64, url="https://example.com", domain="example.com"))
+        self.client.force_authenticate(user=self.staff)
+        self.assertEqual(self.client.get("/api/v1/leads/").status_code, 403)
+        self.staff.user_permissions.add(Permission.objects.get(codename="view_leadcandidate", content_type__app_label="backoffice"))
+        self.staff = get_user_model().objects.get(pk=self.staff.pk)
+        self.client.force_authenticate(user=self.staff)
+        response = self.client.get("/api/v1/leads/?status=manual")
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.json()["results"][0]["result"]["lead_class"], "C")
+        self.assertEqual(response["Cache-Control"], "no-store, private")
+        self.assertEqual(self.client.get("/api/v1/lead-sources/").status_code, 403)
+        self.client.force_authenticate(user=self.root)
+        self.assertEqual(self.client.get("/api/v1/lead-sources/").json()["count"], 1)
+        self.assertEqual(self.client.get("/api/v1/leads/?status=invalid").status_code, 400)
+        self.assertEqual(self.client.patch(f"/api/v1/leads/{candidate_id}/", {"status": "queued"}, format="json").status_code, 405)
+        request = RequestFactory().get("/admin/")
+        request.user = self.root
+        from .models import LeadCandidate
+        self.assertFalse(admin.site._registry[LeadCandidate].has_change_permission(request))

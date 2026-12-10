@@ -1,5 +1,6 @@
 from django.contrib import admin
 from .models import Audit, Booking, BotUser, Outbox, Payment, PaymentIssue
+from .models import LeadCandidate, LeadSource
 
 
 class ReadOnlyAdmin(admin.ModelAdmin):
@@ -61,3 +62,17 @@ class OutboxAdmin(ReadOnlyAdmin):
 
     def get_readonly_fields(self, request, obj=None):
         return tuple(name for name in super().get_readonly_fields(request, obj) if name != "payload")
+
+
+@admin.register(LeadCandidate)
+class LeadCandidateAdmin(ReadOnlyAdmin):
+    list_display = ("title", "status", "source_id", "published_at", "expires_at")
+    list_filter = ("status", "source_id")
+    search_fields = ("title", "content", "url")
+
+
+@admin.register(LeadSource)
+class LeadSourceAdmin(ReadOnlyAdmin):
+    list_display = ("domain", "status", "access_method", "observations", "last_seen_at")
+    list_filter = ("status", "access_method")
+    search_fields = ("domain", "url")

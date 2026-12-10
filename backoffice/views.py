@@ -1,8 +1,8 @@
 from rest_framework.exceptions import ValidationError
 from rest_framework.viewsets import ReadOnlyModelViewSet
-from .models import Audit, Booking, BotUser, Outbox, Payment, PaymentIssue
+from .models import Audit, Booking, BotUser, Outbox, Payment, PaymentIssue, LeadCandidate, LeadSource
 from .serializers import (AuditSerializer, BookingSerializer, BotUserSerializer,
-                          OutboxSerializer, PaymentIssueSerializer, PaymentSerializer)
+                          OutboxSerializer, PaymentIssueSerializer, PaymentSerializer, LeadCandidateSerializer, LeadSourceSerializer)
 
 
 class OperatorReadOnlyViewSet(ReadOnlyModelViewSet):
@@ -51,3 +51,23 @@ class AuditViewSet(OperatorReadOnlyViewSet):
 class OutboxViewSet(OperatorReadOnlyViewSet):
     queryset = Outbox.objects.defer("payload").order_by("-created_at", "-id")
     serializer_class = OutboxSerializer
+
+
+class LeadCandidateViewSet(OperatorReadOnlyViewSet):
+    queryset = LeadCandidate.objects.order_by("-created_at", "-id")
+    serializer_class = LeadCandidateSerializer
+
+    def get_queryset(self):
+        result = super().get_queryset()
+        status = self.request.query_params.get("status")
+        if status:
+            if status not in {"pending", "awaiting_review", "queued", "manual", "possible_duplicate", "update",
+                              "prospect", "tender", "rejected", "expired", "duplicate", "failed", "undated"}:
+                raise ValidationError({"status": "Unknown lead status"})
+            result = result.filter(status=status)
+        return result
+
+
+class LeadSourceViewSet(OperatorReadOnlyViewSet):
+    queryset = LeadSource.objects.order_by("-last_seen_at", "-id")
+    serializer_class = LeadSourceSerializer

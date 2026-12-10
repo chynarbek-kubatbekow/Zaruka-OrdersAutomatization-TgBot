@@ -12,6 +12,9 @@ DEBUG = os.getenv("DJANGO_DEBUG", "false").lower() == "true"
 ALLOWED_HOSTS = [value.strip() for value in os.getenv("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1").split(",") if value.strip()]
 if "*" in ALLOWED_HOSTS:
     raise ImproperlyConfigured("Explicit DJANGO_ALLOWED_HOSTS required")
+deployment_host = os.getenv("VERCEL_URL", "")
+if deployment_host and deployment_host.endswith(".vercel.app") and "/" not in deployment_host:
+    ALLOWED_HOSTS.append(deployment_host)
 CSRF_TRUSTED_ORIGINS = [value.strip() for value in os.getenv("DJANGO_CSRF_TRUSTED_ORIGINS", "").split(",") if value.strip()]
 
 INSTALLED_APPS = [
@@ -36,7 +39,7 @@ TEMPLATES = [{"BACKEND": "django.template.backends.django.DjangoTemplates", "DIR
               "OPTIONS": {"context_processors": ["django.template.context_processors.request",
                  "django.contrib.auth.context_processors.auth", "django.contrib.messages.context_processors.messages"]}}]
 
-url = os.getenv("DATABASE_URL", "")
+url = os.getenv("DJANGO_DATABASE_URL") or os.getenv("DATABASE_URL", "")
 if url:
     url = url.replace("postgresql+psycopg://", "postgresql://", 1)
     if not url.startswith(("postgresql://", "postgres://")):

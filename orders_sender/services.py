@@ -12,7 +12,9 @@ from orders_sender.schemas import Update
 
 def insert_once(db, model, values, key):
     insert = pg_insert if db.bind.dialect.name == "postgresql" else sqlite_insert
-    return db.execute(insert(model).values(**values).on_conflict_do_nothing(index_elements=[key])).rowcount == 1
+    statement = insert(model).values(**values).on_conflict_do_nothing(index_elements=[key])
+    # psycopg rowcount is not reliable for every INSERT execution mode.
+    return db.execute(statement.returning(model.__table__.c[key])).scalar_one_or_none() is not None
 
 
 class BotService:
@@ -59,6 +61,16 @@ class BotService:
         user = self.db.scalar(select(User).where(User.id == actor.id).with_for_update())
         message = update.message
         if message.chat.type != "private" or message.chat.id != actor.id:
+            if message.chat.type in {'group','supergroup'}:
+                from leads.commands import group_command, handle as handle_leads
+                from leads.config import load, destination
+                requested = group_command(message.text)
+                if requested and message.chat.id == destination(load()[0]):
+                    current = now()
+                    if user.last_action_at and (current-user.last_action_at.replace(tzinfo=timezone.utc)).total_seconds() < 1:
+                        return True
+                    user.last_action_at = current
+                    handle_leads(self, actor.id, *requested, reply_chat=message.chat.id)
             return True
         if message.successful_payment:
             self.payment(actor.id, message.successful_payment)
@@ -80,8 +92,23 @@ class BotService:
         command, _, arg = text.partition(" ")
         command = command.split("@")[0].lower()
         arg = arg.strip()
+        from leads.commands import handle as handle_leads
+        if command == '/start' and arg:
+            from leads.links import decode
+            try:
+                requested = decode(arg)
+            except ValueError:
+                self.say(actor.id, 'Ссылка устарела или повреждена. Откройте /manual.')
+                return True
+            handle_leads(self, actor.id, *requested)
+            return True
+        if handle_leads(self, actor.id, command, arg):
+            return True
         if command in {"/start", "/help"}:
             self.say(actor.id, "Команды:\n/verify — подтвердить контакт\n/book — создать заявку\n/my — мои заявки\n/pay ID — оплатить\n/cancel [ID] — отменить\n/support — поддержка\n/paysupport — помощь с оплатой")
+            if actor.id in self.config.admin_ids:
+                from leads.links import menu
+                self.say(actor.id, 'ZARUKA — выберите раздел:', reply_markup={'inline_keyboard': menu()})
         elif command == "/verify":
             user.state = "verify"
             self.say(actor.id, "Подтвердите свой контакт кнопкой ниже.", reply_markup={"keyboard": [[{"text": "Подтвердить контакт", "request_contact": True}]], "resize_keyboard": True, "one_time_keyboard": True})

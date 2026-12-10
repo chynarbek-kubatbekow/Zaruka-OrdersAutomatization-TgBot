@@ -1,0 +1,1812 @@
+{
+  "version": 1,
+  "products": [
+    "dresses",
+    "trousers",
+    "suits",
+    "shirts",
+    "knitwear"
+  ],
+  "rows": [
+    {
+      "source": "web-dresses",
+      "index": 0,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "ищем цех",
+      "query": "ищем цех женские платья пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-dresses",
+      "index": 1,
+      "product": "dresses",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "тигүү цехи керек",
+      "query": "тигүү цехи керек көйнөк Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-dresses",
+      "index": 2,
+      "product": "dresses",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "тігін цехын іздейміз",
+      "query": "тігін цехын іздейміз көйлек Қазақстан Алматы"
+    },
+    {
+      "source": "web-dresses",
+      "index": 3,
+      "product": "dresses",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "tikuv sexi kerak",
+      "query": "tikuv sexi kerak ayollar ko'ylagi O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-dresses",
+      "index": 4,
+      "product": "dresses",
+      "language": "en",
+      "region": "international",
+      "intent": "brand looking for sewing factory",
+      "query": "brand looking for sewing factory dresses bulk order"
+    },
+    {
+      "source": "web-dresses",
+      "index": 5,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские платья пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-dresses",
+      "index": 6,
+      "product": "dresses",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "тигүүгө заказ беребиз",
+      "query": "тигүүгө заказ беребиз көйнөк Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-dresses",
+      "index": 7,
+      "product": "dresses",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "киім тігуге тапсырыс береміз",
+      "query": "киім тігуге тапсырыс береміз көйлек Қазақстан Алматы"
+    },
+    {
+      "source": "web-dresses",
+      "index": 8,
+      "product": "dresses",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "tikishga buyurtma beramiz",
+      "query": "tikishga buyurtma beramiz ayollar ko'ylagi O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-dresses",
+      "index": 9,
+      "product": "dresses",
+      "language": "en",
+      "region": "international",
+      "intent": "place garment manufacturing order",
+      "query": "place garment manufacturing order dresses bulk order"
+    },
+    {
+      "source": "web-dresses",
+      "index": 10,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские платья пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-dresses",
+      "index": 11,
+      "product": "dresses",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "кийим тигүү өндүрүшүн издейбиз",
+      "query": "кийим тигүү өндүрүшүн издейбиз көйнөк Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-dresses",
+      "index": 12,
+      "product": "dresses",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "келісімшартпен тігу қажет",
+      "query": "келісімшартпен тігу қажет көйлек Қазақстан Алматы"
+    },
+    {
+      "source": "web-dresses",
+      "index": 13,
+      "product": "dresses",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "kontrakt asosida tikish kerak",
+      "query": "kontrakt asosida tikish kerak ayollar ko'ylagi O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-dresses",
+      "index": 14,
+      "product": "dresses",
+      "language": "en",
+      "region": "international",
+      "intent": "contract sewing services wanted",
+      "query": "contract sewing services wanted dresses bulk order"
+    },
+    {
+      "source": "web-dresses",
+      "index": 15,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские платья пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-dresses",
+      "index": 16,
+      "product": "dresses",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "кийим өндүрүүчү керек",
+      "query": "кийим өндүрүүчү керек көйнөк Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-dresses",
+      "index": 17,
+      "product": "dresses",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "киім өндіруші керек",
+      "query": "киім өндіруші керек көйлек Қазақстан Алматы"
+    },
+    {
+      "source": "web-dresses",
+      "index": 18,
+      "product": "dresses",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "kiyim ishlab chiqaruvchi izlaymiz",
+      "query": "kiyim ishlab chiqaruvchi izlaymiz ayollar ko'ylagi O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-dresses",
+      "index": 19,
+      "product": "dresses",
+      "language": "en",
+      "region": "international",
+      "intent": "clothing manufacturer needed",
+      "query": "clothing manufacturer needed dresses bulk order"
+    },
+    {
+      "source": "web-dresses",
+      "index": 20,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "ищем цех",
+      "query": "ищем цех женские платья пошив партия Россия Москва"
+    },
+    {
+      "source": "web-dresses",
+      "index": 21,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские платья пошив партия Россия Москва"
+    },
+    {
+      "source": "web-dresses",
+      "index": 22,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские платья пошив партия Россия Москва"
+    },
+    {
+      "source": "web-dresses",
+      "index": 23,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские платья пошив партия Россия Москва"
+    },
+    {
+      "source": "web-dresses",
+      "index": 24,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "ищем цех",
+      "query": "ищем цех женские платья пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-dresses",
+      "index": 25,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские платья пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-dresses",
+      "index": 26,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские платья пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-dresses",
+      "index": 27,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские платья пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-dresses",
+      "index": 28,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "ищем цех",
+      "query": "ищем цех женские платья пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-dresses",
+      "index": 29,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские платья пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-dresses",
+      "index": 30,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские платья пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-dresses",
+      "index": 31,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские платья пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-dresses",
+      "index": 32,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "ищем цех",
+      "query": "ищем цех женские платья пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-dresses",
+      "index": 33,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские платья пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-dresses",
+      "index": 34,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские платья пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-dresses",
+      "index": 35,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские платья пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-dresses",
+      "index": 36,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "ищем цех",
+      "query": "ищем цех женские платья пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-dresses",
+      "index": 37,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские платья пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-dresses",
+      "index": 38,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские платья пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-dresses",
+      "index": 39,
+      "product": "dresses",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские платья пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-trousers",
+      "index": 0,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "ищем цех",
+      "query": "ищем цех женские брюки пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-trousers",
+      "index": 1,
+      "product": "trousers",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "тигүү цехи керек",
+      "query": "тигүү цехи керек шым Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-trousers",
+      "index": 2,
+      "product": "trousers",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "тігін цехын іздейміз",
+      "query": "тігін цехын іздейміз шалбар Қазақстан Алматы"
+    },
+    {
+      "source": "web-trousers",
+      "index": 3,
+      "product": "trousers",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "tikuv sexi kerak",
+      "query": "tikuv sexi kerak shim O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-trousers",
+      "index": 4,
+      "product": "trousers",
+      "language": "en",
+      "region": "international",
+      "intent": "brand looking for sewing factory",
+      "query": "brand looking for sewing factory trousers bulk order"
+    },
+    {
+      "source": "web-trousers",
+      "index": 5,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские брюки пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-trousers",
+      "index": 6,
+      "product": "trousers",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "тигүүгө заказ беребиз",
+      "query": "тигүүгө заказ беребиз шым Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-trousers",
+      "index": 7,
+      "product": "trousers",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "киім тігуге тапсырыс береміз",
+      "query": "киім тігуге тапсырыс береміз шалбар Қазақстан Алматы"
+    },
+    {
+      "source": "web-trousers",
+      "index": 8,
+      "product": "trousers",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "tikishga buyurtma beramiz",
+      "query": "tikishga buyurtma beramiz shim O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-trousers",
+      "index": 9,
+      "product": "trousers",
+      "language": "en",
+      "region": "international",
+      "intent": "place garment manufacturing order",
+      "query": "place garment manufacturing order trousers bulk order"
+    },
+    {
+      "source": "web-trousers",
+      "index": 10,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские брюки пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-trousers",
+      "index": 11,
+      "product": "trousers",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "кийим тигүү өндүрүшүн издейбиз",
+      "query": "кийим тигүү өндүрүшүн издейбиз шым Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-trousers",
+      "index": 12,
+      "product": "trousers",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "келісімшартпен тігу қажет",
+      "query": "келісімшартпен тігу қажет шалбар Қазақстан Алматы"
+    },
+    {
+      "source": "web-trousers",
+      "index": 13,
+      "product": "trousers",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "kontrakt asosida tikish kerak",
+      "query": "kontrakt asosida tikish kerak shim O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-trousers",
+      "index": 14,
+      "product": "trousers",
+      "language": "en",
+      "region": "international",
+      "intent": "contract sewing services wanted",
+      "query": "contract sewing services wanted trousers bulk order"
+    },
+    {
+      "source": "web-trousers",
+      "index": 15,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские брюки пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-trousers",
+      "index": 16,
+      "product": "trousers",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "кийим өндүрүүчү керек",
+      "query": "кийим өндүрүүчү керек шым Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-trousers",
+      "index": 17,
+      "product": "trousers",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "киім өндіруші керек",
+      "query": "киім өндіруші керек шалбар Қазақстан Алматы"
+    },
+    {
+      "source": "web-trousers",
+      "index": 18,
+      "product": "trousers",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "kiyim ishlab chiqaruvchi izlaymiz",
+      "query": "kiyim ishlab chiqaruvchi izlaymiz shim O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-trousers",
+      "index": 19,
+      "product": "trousers",
+      "language": "en",
+      "region": "international",
+      "intent": "clothing manufacturer needed",
+      "query": "clothing manufacturer needed trousers bulk order"
+    },
+    {
+      "source": "web-trousers",
+      "index": 20,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "ищем цех",
+      "query": "ищем цех женские брюки пошив партия Россия Москва"
+    },
+    {
+      "source": "web-trousers",
+      "index": 21,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские брюки пошив партия Россия Москва"
+    },
+    {
+      "source": "web-trousers",
+      "index": 22,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские брюки пошив партия Россия Москва"
+    },
+    {
+      "source": "web-trousers",
+      "index": 23,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские брюки пошив партия Россия Москва"
+    },
+    {
+      "source": "web-trousers",
+      "index": 24,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "ищем цех",
+      "query": "ищем цех женские брюки пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-trousers",
+      "index": 25,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские брюки пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-trousers",
+      "index": 26,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские брюки пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-trousers",
+      "index": 27,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские брюки пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-trousers",
+      "index": 28,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "ищем цех",
+      "query": "ищем цех женские брюки пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-trousers",
+      "index": 29,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские брюки пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-trousers",
+      "index": 30,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские брюки пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-trousers",
+      "index": 31,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские брюки пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-trousers",
+      "index": 32,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "ищем цех",
+      "query": "ищем цех женские брюки пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-trousers",
+      "index": 33,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские брюки пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-trousers",
+      "index": 34,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские брюки пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-trousers",
+      "index": 35,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские брюки пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-trousers",
+      "index": 36,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "ищем цех",
+      "query": "ищем цех женские брюки пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-trousers",
+      "index": 37,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские брюки пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-trousers",
+      "index": 38,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские брюки пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-trousers",
+      "index": 39,
+      "product": "trousers",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские брюки пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-suits",
+      "index": 0,
+      "product": "suits",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "ищем цех",
+      "query": "ищем цех женские костюмы пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-suits",
+      "index": 1,
+      "product": "suits",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "тигүү цехи керек",
+      "query": "тигүү цехи керек костюм Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-suits",
+      "index": 2,
+      "product": "suits",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "тігін цехын іздейміз",
+      "query": "тігін цехын іздейміз костюм Қазақстан Алматы"
+    },
+    {
+      "source": "web-suits",
+      "index": 3,
+      "product": "suits",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "tikuv sexi kerak",
+      "query": "tikuv sexi kerak kostyum O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-suits",
+      "index": 4,
+      "product": "suits",
+      "language": "en",
+      "region": "international",
+      "intent": "brand looking for sewing factory",
+      "query": "brand looking for sewing factory suits bulk order"
+    },
+    {
+      "source": "web-suits",
+      "index": 5,
+      "product": "suits",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские костюмы пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-suits",
+      "index": 6,
+      "product": "suits",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "тигүүгө заказ беребиз",
+      "query": "тигүүгө заказ беребиз костюм Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-suits",
+      "index": 7,
+      "product": "suits",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "киім тігуге тапсырыс береміз",
+      "query": "киім тігуге тапсырыс береміз костюм Қазақстан Алматы"
+    },
+    {
+      "source": "web-suits",
+      "index": 8,
+      "product": "suits",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "tikishga buyurtma beramiz",
+      "query": "tikishga buyurtma beramiz kostyum O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-suits",
+      "index": 9,
+      "product": "suits",
+      "language": "en",
+      "region": "international",
+      "intent": "place garment manufacturing order",
+      "query": "place garment manufacturing order suits bulk order"
+    },
+    {
+      "source": "web-suits",
+      "index": 10,
+      "product": "suits",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские костюмы пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-suits",
+      "index": 11,
+      "product": "suits",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "кийим тигүү өндүрүшүн издейбиз",
+      "query": "кийим тигүү өндүрүшүн издейбиз костюм Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-suits",
+      "index": 12,
+      "product": "suits",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "келісімшартпен тігу қажет",
+      "query": "келісімшартпен тігу қажет костюм Қазақстан Алматы"
+    },
+    {
+      "source": "web-suits",
+      "index": 13,
+      "product": "suits",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "kontrakt asosida tikish kerak",
+      "query": "kontrakt asosida tikish kerak kostyum O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-suits",
+      "index": 14,
+      "product": "suits",
+      "language": "en",
+      "region": "international",
+      "intent": "contract sewing services wanted",
+      "query": "contract sewing services wanted suits bulk order"
+    },
+    {
+      "source": "web-suits",
+      "index": 15,
+      "product": "suits",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские костюмы пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-suits",
+      "index": 16,
+      "product": "suits",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "кийим өндүрүүчү керек",
+      "query": "кийим өндүрүүчү керек костюм Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-suits",
+      "index": 17,
+      "product": "suits",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "киім өндіруші керек",
+      "query": "киім өндіруші керек костюм Қазақстан Алматы"
+    },
+    {
+      "source": "web-suits",
+      "index": 18,
+      "product": "suits",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "kiyim ishlab chiqaruvchi izlaymiz",
+      "query": "kiyim ishlab chiqaruvchi izlaymiz kostyum O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-suits",
+      "index": 19,
+      "product": "suits",
+      "language": "en",
+      "region": "international",
+      "intent": "clothing manufacturer needed",
+      "query": "clothing manufacturer needed suits bulk order"
+    },
+    {
+      "source": "web-suits",
+      "index": 20,
+      "product": "suits",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "ищем цех",
+      "query": "ищем цех женские костюмы пошив партия Россия Москва"
+    },
+    {
+      "source": "web-suits",
+      "index": 21,
+      "product": "suits",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские костюмы пошив партия Россия Москва"
+    },
+    {
+      "source": "web-suits",
+      "index": 22,
+      "product": "suits",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские костюмы пошив партия Россия Москва"
+    },
+    {
+      "source": "web-suits",
+      "index": 23,
+      "product": "suits",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские костюмы пошив партия Россия Москва"
+    },
+    {
+      "source": "web-suits",
+      "index": 24,
+      "product": "suits",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "ищем цех",
+      "query": "ищем цех женские костюмы пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-suits",
+      "index": 25,
+      "product": "suits",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские костюмы пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-suits",
+      "index": 26,
+      "product": "suits",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские костюмы пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-suits",
+      "index": 27,
+      "product": "suits",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские костюмы пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-suits",
+      "index": 28,
+      "product": "suits",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "ищем цех",
+      "query": "ищем цех женские костюмы пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-suits",
+      "index": 29,
+      "product": "suits",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские костюмы пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-suits",
+      "index": 30,
+      "product": "suits",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские костюмы пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-suits",
+      "index": 31,
+      "product": "suits",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские костюмы пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-suits",
+      "index": 32,
+      "product": "suits",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "ищем цех",
+      "query": "ищем цех женские костюмы пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-suits",
+      "index": 33,
+      "product": "suits",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские костюмы пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-suits",
+      "index": 34,
+      "product": "suits",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские костюмы пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-suits",
+      "index": 35,
+      "product": "suits",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские костюмы пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-suits",
+      "index": 36,
+      "product": "suits",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "ищем цех",
+      "query": "ищем цех женские костюмы пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-suits",
+      "index": 37,
+      "product": "suits",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "разместим заказ",
+      "query": "разместим заказ женские костюмы пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-suits",
+      "index": 38,
+      "product": "suits",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив женские костюмы пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-suits",
+      "index": 39,
+      "product": "suits",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "нужен производитель",
+      "query": "нужен производитель женские костюмы пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-shirts",
+      "index": 0,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "ищем цех",
+      "query": "ищем цех рубашки блузки пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-shirts",
+      "index": 1,
+      "product": "shirts",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "тигүү цехи керек",
+      "query": "тигүү цехи керек рубашка Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-shirts",
+      "index": 2,
+      "product": "shirts",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "тігін цехын іздейміз",
+      "query": "тігін цехын іздейміз жейде Қазақстан Алматы"
+    },
+    {
+      "source": "web-shirts",
+      "index": 3,
+      "product": "shirts",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "tikuv sexi kerak",
+      "query": "tikuv sexi kerak ko'ylak bluzka O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-shirts",
+      "index": 4,
+      "product": "shirts",
+      "language": "en",
+      "region": "international",
+      "intent": "brand looking for sewing factory",
+      "query": "brand looking for sewing factory shirts blouses bulk order"
+    },
+    {
+      "source": "web-shirts",
+      "index": 5,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "разместим заказ",
+      "query": "разместим заказ рубашки блузки пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-shirts",
+      "index": 6,
+      "product": "shirts",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "тигүүгө заказ беребиз",
+      "query": "тигүүгө заказ беребиз рубашка Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-shirts",
+      "index": 7,
+      "product": "shirts",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "киім тігуге тапсырыс береміз",
+      "query": "киім тігуге тапсырыс береміз жейде Қазақстан Алматы"
+    },
+    {
+      "source": "web-shirts",
+      "index": 8,
+      "product": "shirts",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "tikishga buyurtma beramiz",
+      "query": "tikishga buyurtma beramiz ko'ylak bluzka O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-shirts",
+      "index": 9,
+      "product": "shirts",
+      "language": "en",
+      "region": "international",
+      "intent": "place garment manufacturing order",
+      "query": "place garment manufacturing order shirts blouses bulk order"
+    },
+    {
+      "source": "web-shirts",
+      "index": 10,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив рубашки блузки пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-shirts",
+      "index": 11,
+      "product": "shirts",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "кийим тигүү өндүрүшүн издейбиз",
+      "query": "кийим тигүү өндүрүшүн издейбиз рубашка Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-shirts",
+      "index": 12,
+      "product": "shirts",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "келісімшартпен тігу қажет",
+      "query": "келісімшартпен тігу қажет жейде Қазақстан Алматы"
+    },
+    {
+      "source": "web-shirts",
+      "index": 13,
+      "product": "shirts",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "kontrakt asosida tikish kerak",
+      "query": "kontrakt asosida tikish kerak ko'ylak bluzka O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-shirts",
+      "index": 14,
+      "product": "shirts",
+      "language": "en",
+      "region": "international",
+      "intent": "contract sewing services wanted",
+      "query": "contract sewing services wanted shirts blouses bulk order"
+    },
+    {
+      "source": "web-shirts",
+      "index": 15,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "нужен производитель",
+      "query": "нужен производитель рубашки блузки пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-shirts",
+      "index": 16,
+      "product": "shirts",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "кийим өндүрүүчү керек",
+      "query": "кийим өндүрүүчү керек рубашка Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-shirts",
+      "index": 17,
+      "product": "shirts",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "киім өндіруші керек",
+      "query": "киім өндіруші керек жейде Қазақстан Алматы"
+    },
+    {
+      "source": "web-shirts",
+      "index": 18,
+      "product": "shirts",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "kiyim ishlab chiqaruvchi izlaymiz",
+      "query": "kiyim ishlab chiqaruvchi izlaymiz ko'ylak bluzka O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-shirts",
+      "index": 19,
+      "product": "shirts",
+      "language": "en",
+      "region": "international",
+      "intent": "clothing manufacturer needed",
+      "query": "clothing manufacturer needed shirts blouses bulk order"
+    },
+    {
+      "source": "web-shirts",
+      "index": 20,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "ищем цех",
+      "query": "ищем цех рубашки блузки пошив партия Россия Москва"
+    },
+    {
+      "source": "web-shirts",
+      "index": 21,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "разместим заказ",
+      "query": "разместим заказ рубашки блузки пошив партия Россия Москва"
+    },
+    {
+      "source": "web-shirts",
+      "index": 22,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив рубашки блузки пошив партия Россия Москва"
+    },
+    {
+      "source": "web-shirts",
+      "index": 23,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "нужен производитель",
+      "query": "нужен производитель рубашки блузки пошив партия Россия Москва"
+    },
+    {
+      "source": "web-shirts",
+      "index": 24,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "ищем цех",
+      "query": "ищем цех рубашки блузки пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-shirts",
+      "index": 25,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "разместим заказ",
+      "query": "разместим заказ рубашки блузки пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-shirts",
+      "index": 26,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив рубашки блузки пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-shirts",
+      "index": 27,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "нужен производитель",
+      "query": "нужен производитель рубашки блузки пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-shirts",
+      "index": 28,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "ищем цех",
+      "query": "ищем цех рубашки блузки пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-shirts",
+      "index": 29,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "разместим заказ",
+      "query": "разместим заказ рубашки блузки пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-shirts",
+      "index": 30,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив рубашки блузки пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-shirts",
+      "index": 31,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "нужен производитель",
+      "query": "нужен производитель рубашки блузки пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-shirts",
+      "index": 32,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "ищем цех",
+      "query": "ищем цех рубашки блузки пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-shirts",
+      "index": 33,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "разместим заказ",
+      "query": "разместим заказ рубашки блузки пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-shirts",
+      "index": 34,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив рубашки блузки пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-shirts",
+      "index": 35,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "нужен производитель",
+      "query": "нужен производитель рубашки блузки пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-shirts",
+      "index": 36,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "ищем цех",
+      "query": "ищем цех рубашки блузки пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-shirts",
+      "index": 37,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "разместим заказ",
+      "query": "разместим заказ рубашки блузки пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-shirts",
+      "index": 38,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив рубашки блузки пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-shirts",
+      "index": 39,
+      "product": "shirts",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "нужен производитель",
+      "query": "нужен производитель рубашки блузки пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 0,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "ищем цех",
+      "query": "ищем цех трикотаж одежда пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 1,
+      "product": "knitwear",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "тигүү цехи керек",
+      "query": "тигүү цехи керек трикотаж кийим Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 2,
+      "product": "knitwear",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "тігін цехын іздейміз",
+      "query": "тігін цехын іздейміз трикотаж киім Қазақстан Алматы"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 3,
+      "product": "knitwear",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "tikuv sexi kerak",
+      "query": "tikuv sexi kerak trikotaj kiyim O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 4,
+      "product": "knitwear",
+      "language": "en",
+      "region": "international",
+      "intent": "brand looking for sewing factory",
+      "query": "brand looking for sewing factory knitwear bulk order"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 5,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "разместим заказ",
+      "query": "разместим заказ трикотаж одежда пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 6,
+      "product": "knitwear",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "тигүүгө заказ беребиз",
+      "query": "тигүүгө заказ беребиз трикотаж кийим Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 7,
+      "product": "knitwear",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "киім тігуге тапсырыс береміз",
+      "query": "киім тігуге тапсырыс береміз трикотаж киім Қазақстан Алматы"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 8,
+      "product": "knitwear",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "tikishga buyurtma beramiz",
+      "query": "tikishga buyurtma beramiz trikotaj kiyim O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 9,
+      "product": "knitwear",
+      "language": "en",
+      "region": "international",
+      "intent": "place garment manufacturing order",
+      "query": "place garment manufacturing order knitwear bulk order"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 10,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив трикотаж одежда пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 11,
+      "product": "knitwear",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "кийим тигүү өндүрүшүн издейбиз",
+      "query": "кийим тигүү өндүрүшүн издейбиз трикотаж кийим Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 12,
+      "product": "knitwear",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "келісімшартпен тігу қажет",
+      "query": "келісімшартпен тігу қажет трикотаж киім Қазақстан Алматы"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 13,
+      "product": "knitwear",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "kontrakt asosida tikish kerak",
+      "query": "kontrakt asosida tikish kerak trikotaj kiyim O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 14,
+      "product": "knitwear",
+      "language": "en",
+      "region": "international",
+      "intent": "contract sewing services wanted",
+      "query": "contract sewing services wanted knitwear bulk order"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 15,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "нужен производитель",
+      "query": "нужен производитель трикотаж одежда пошив партия Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 16,
+      "product": "knitwear",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "кийим өндүрүүчү керек",
+      "query": "кийим өндүрүүчү керек трикотаж кийим Кыргызстан Бишкек"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 17,
+      "product": "knitwear",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "киім өндіруші керек",
+      "query": "киім өндіруші керек трикотаж киім Қазақстан Алматы"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 18,
+      "product": "knitwear",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "kiyim ishlab chiqaruvchi izlaymiz",
+      "query": "kiyim ishlab chiqaruvchi izlaymiz trikotaj kiyim O‘zbekiston Toshkent"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 19,
+      "product": "knitwear",
+      "language": "en",
+      "region": "international",
+      "intent": "clothing manufacturer needed",
+      "query": "clothing manufacturer needed knitwear bulk order"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 20,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "ищем цех",
+      "query": "ищем цех трикотаж одежда пошив партия Россия Москва"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 21,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "разместим заказ",
+      "query": "разместим заказ трикотаж одежда пошив партия Россия Москва"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 22,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив трикотаж одежда пошив партия Россия Москва"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 23,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Россия Москва",
+      "intent": "нужен производитель",
+      "query": "нужен производитель трикотаж одежда пошив партия Россия Москва"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 24,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "ищем цех",
+      "query": "ищем цех трикотаж одежда пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 25,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "разместим заказ",
+      "query": "разместим заказ трикотаж одежда пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 26,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив трикотаж одежда пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 27,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "нужен производитель",
+      "query": "нужен производитель трикотаж одежда пошив партия Россия Санкт-Петербург"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 28,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "ищем цех",
+      "query": "ищем цех трикотаж одежда пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 29,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "разместим заказ",
+      "query": "разместим заказ трикотаж одежда пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 30,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив трикотаж одежда пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 31,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "нужен производитель",
+      "query": "нужен производитель трикотаж одежда пошив партия Казахстан Алматы"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 32,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "ищем цех",
+      "query": "ищем цех трикотаж одежда пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 33,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "разместим заказ",
+      "query": "разместим заказ трикотаж одежда пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 34,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив трикотаж одежда пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 35,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "нужен производитель",
+      "query": "нужен производитель трикотаж одежда пошив партия Узбекистан Ташкент"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 36,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "ищем цех",
+      "query": "ищем цех трикотаж одежда пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 37,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "разместим заказ",
+      "query": "разместим заказ трикотаж одежда пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 38,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "требуется контрактный пошив",
+      "query": "требуется контрактный пошив трикотаж одежда пошив партия Беларусь Минск"
+    },
+    {
+      "source": "web-knitwear",
+      "index": 39,
+      "product": "knitwear",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "нужен производитель",
+      "query": "нужен производитель трикотаж одежда пошив партия Беларусь Минск"
+    }
+  ]
+}

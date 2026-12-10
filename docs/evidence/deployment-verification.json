@@ -1,0 +1,19 @@
+{
+  "deployment_id": "dpl_GJurUUhQMQf64ALyvAj2rksUkHcH",
+  "deployment_state": "READY",
+  "public_url": "https://zaruka-tgbot-chynarbek2804-7803.vercel.app",
+  "readiness_http": 200,
+  "backend_tests_passed": 129,
+  "django_tests_passed": 12,
+  "production_proof_run": "d09873269062446b92dcd3516b47ecf7",
+  "production_web_queries_completed": 12,
+  "rotation_matches_saved_jobs": true,
+  "production_direct_sources_completed": [
+    "bee-orders",
+    "fl-projects-rss",
+    "freelance-ua-rss",
+    "uk-public-tenders"
+  ],
+  "run_report_delivery": "sent",
+  "remaining_ai_limitation": "Gemini HTTP 429"
+}

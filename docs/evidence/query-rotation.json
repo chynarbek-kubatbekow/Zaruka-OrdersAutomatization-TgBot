@@ -1,0 +1,123 @@
+{
+  "at": "2026-12-08T12:15:41.024410+00:00",
+  "selected": [
+    {
+      "source": "tavily-discovery",
+      "query_index": 3,
+      "query": "швейные заказы Кыргызстан Казахстан заказчик"
+    },
+    {
+      "source": "tavily-discovery",
+      "query_index": 4,
+      "query": "garment manufacturing orders buyer requests sewing"
+    },
+    {
+      "source": "web-dresses",
+      "query_index": 24,
+      "query": "ищем цех женские платья пошив партия Россия Санкт-Петербург",
+      "product": "dresses",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "ищем цех"
+    },
+    {
+      "source": "web-dresses",
+      "query_index": 25,
+      "query": "разместим заказ женские платья пошив партия Россия Санкт-Петербург",
+      "product": "dresses",
+      "language": "ru",
+      "region": "Россия Санкт-Петербург",
+      "intent": "разместим заказ"
+    },
+    {
+      "source": "web-trousers",
+      "query_index": 31,
+      "query": "нужен производитель женские брюки пошив партия Казахстан Алматы",
+      "product": "trousers",
+      "language": "ru",
+      "region": "Казахстан Алматы",
+      "intent": "нужен производитель"
+    },
+    {
+      "source": "web-trousers",
+      "query_index": 32,
+      "query": "ищем цех женские брюки пошив партия Узбекистан Ташкент",
+      "product": "trousers",
+      "language": "ru",
+      "region": "Узбекистан Ташкент",
+      "intent": "ищем цех"
+    },
+    {
+      "source": "web-suits",
+      "query_index": 38,
+      "query": "требуется контрактный пошив женские костюмы пошив партия Беларусь Минск",
+      "product": "suits",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "требуется контрактный пошив"
+    },
+    {
+      "source": "web-suits",
+      "query_index": 39,
+      "query": "нужен производитель женские костюмы пошив партия Беларусь Минск",
+      "product": "suits",
+      "language": "ru",
+      "region": "Беларусь Минск",
+      "intent": "нужен производитель"
+    },
+    {
+      "source": "web-shirts",
+      "query_index": 5,
+      "query": "разместим заказ рубашки блузки пошив партия Кыргызстан Бишкек",
+      "product": "shirts",
+      "language": "ru",
+      "region": "Кыргызстан Бишкек",
+      "intent": "разместим заказ"
+    },
+    {
+      "source": "web-shirts",
+      "query_index": 6,
+      "query": "тигүүгө заказ беребиз рубашка Кыргызстан Бишкек",
+      "product": "shirts",
+      "language": "ky",
+      "region": "Кыргызстан Бишкек",
+      "intent": "тигүүгө заказ беребиз"
+    },
+    {
+      "source": "web-knitwear",
+      "query_index": 12,
+      "query": "келісімшартпен тігу қажет трикотаж киім Қазақстан Алматы",
+      "product": "knitwear",
+      "language": "kk",
+      "region": "Қазақстан Алматы",
+      "intent": "келісімшартпен тігу қажет"
+    },
+    {
+      "source": "web-knitwear",
+      "query_index": 13,
+      "query": "kontrakt asosida tikish kerak trikotaj kiyim O‘zbekiston Toshkent",
+      "product": "knitwear",
+      "language": "uz",
+      "region": "O‘zbekiston Toshkent",
+      "intent": "kontrakt asosida tikish kerak"
+    }
+  ],
+  "per_run": 12,
+  "max_basic_credits_per_24_runs": 288,
+  "coverage_24_hours": {
+    "tavily-discovery": 8,
+    "web-dresses": 40,
+    "web-trousers": 40,
+    "web-suits": 40,
+    "web-shirts": 40,
+    "web-knitwear": 40
+  },
+  "bank_sizes": {
+    "tavily-discovery": 8,
+    "web-dresses": 40,
+    "web-trousers": 40,
+    "web-suits": 40,
+    "web-shirts": 40,
+    "web-knitwear": 40
+  }
+}

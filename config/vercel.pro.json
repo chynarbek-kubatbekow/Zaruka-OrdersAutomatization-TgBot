@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "python manage.py collectstatic --noinput",
+  "functions": {"app.py": {"maxDuration": 60}},
+  "crons": [
+    {"path": "/api/jobs/leads", "schedule": "*/30 * * * *"},
+    {"path": "/api/jobs/leads/work", "schedule": "* * * * *"},
+    {"path": "/api/jobs/outbox", "schedule": "* * * * *"}
+  ]
+}

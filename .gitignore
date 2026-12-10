@@ -8,4 +8,6 @@ __pycache__/
 .vercel/
 .pytest_cache/
 .tools/
+*.session
+*.session-journal
 staticfiles/

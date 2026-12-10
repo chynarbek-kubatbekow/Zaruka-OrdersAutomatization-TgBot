@@ -1,0 +1,55 @@
+{
+  "models": [
+    {
+      "id": "openai-primary",
+      "protocol": "openai",
+      "endpoint": "https://api.openai.com/v1/chat/completions",
+      "model": "REPLACE_WITH_AVAILABLE_MODEL",
+      "key_env": "OPENAI_API_KEY",
+      "token_parameter": "max_completion_tokens"
+    },
+    {
+      "id": "claude-reviewer",
+      "protocol": "anthropic",
+      "endpoint": "https://api.anthropic.com/v1/messages",
+      "model": "REPLACE_WITH_AVAILABLE_MODEL",
+      "key_env": "ANTHROPIC_API_KEY"
+    },
+    {
+      "id": "gemini-reviewer",
+      "protocol": "openai",
+      "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+      "model": "REPLACE_WITH_AVAILABLE_MODEL",
+      "key_env": "GEMINI_API_KEY",
+      "token_parameter": "max_tokens"
+    },
+    {
+      "id": "gateway-pool",
+      "protocol": "openai",
+      "endpoint": "https://ai-gateway.vercel.sh/v1/chat/completions",
+      "model": "REPLACE_WITH_PROVIDER/MODEL",
+      "key_env": "AI_GATEWAY_API_KEY"
+    }
+  ],
+  "sources": [
+    {
+      "id": "web-search",
+      "kind": "tavily",
+      "key_env": "TAVILY_API_KEY",
+      "queries": ["ищу швейный цех заказ пошив партии одежды"],
+      "domains": [],
+      "accept_search_dates": false
+    },
+    {
+      "id": "orders-rss",
+      "kind": "rss",
+      "url": "https://example.com/orders/feed.xml"
+    },
+    {
+      "id": "application-api",
+      "kind": "json",
+      "url": "https://example.com/api/orders-feed",
+      "key_env": "ORDERS_FEED_API_KEY"
+    }
+  ]
+}

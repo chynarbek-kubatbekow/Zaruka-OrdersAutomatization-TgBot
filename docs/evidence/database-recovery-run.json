@@ -1,0 +1,157 @@
+{
+  "checked_at_utc": "2026-12-10T08:37:54.291186+00:00",
+  "run_id": "b1bae0c4ab1749d79b220f836b7c011d",
+  "start_utc": "2026-12-10T08:36:35.958933+00:00",
+  "reported": false,
+  "report_delivery": null,
+  "web_query_count": 12,
+  "rotation_matches_saved_jobs": true,
+  "web_statuses": {
+    "pending": 12
+  },
+  "web_queries": [
+    {
+      "source": "tavily-discovery",
+      "index": 3,
+      "query": "швейные заказы Кыргызстан Казахстан заказчик",
+      "status": "pending",
+      "error": null
+    },
+    {
+      "source": "tavily-discovery",
+      "index": 4,
+      "query": "garment manufacturing orders buyer requests sewing",
+      "status": "pending",
+      "error": null
+    },
+    {
+      "source": "web-dresses",
+      "index": 32,
+      "query": "ищем цех женские платья пошив партия Узбекистан Ташкент",
+      "status": "pending",
+      "error": null
+    },
+    {
+      "source": "web-dresses",
+      "index": 33,
+      "query": "разместим заказ женские платья пошив партия Узбекистан Ташкент",
+      "status": "pending",
+      "error": null
+    },
+    {
+      "source": "web-trousers",
+      "index": 39,
+      "query": "нужен производитель женские брюки пошив партия Беларусь Минск",
+      "status": "pending",
+      "error": null
+    },
+    {
+      "source": "web-trousers",
+      "index": 0,
+      "query": "ищем цех женские брюки пошив партия Кыргызстан Бишкек",
+      "status": "pending",
+      "error": null
+    },
+    {
+      "source": "web-suits",
+      "index": 6,
+      "query": "тигүүгө заказ беребиз костюм Кыргызстан Бишкек",
+      "status": "pending",
+      "error": null
+    },
+    {
+      "source": "web-suits",
+      "index": 7,
+      "query": "киім тігуге тапсырыс береміз костюм Қазақстан Алматы",
+      "status": "pending",
+      "error": null
+    },
+    {
+      "source": "web-shirts",
+      "index": 13,
+      "query": "kontrakt asosida tikish kerak ko'ylak bluzka O‘zbekiston Toshkent",
+      "status": "pending",
+      "error": null
+    },
+    {
+      "source": "web-shirts",
+      "index": 14,
+      "query": "contract sewing services wanted shirts blouses bulk order",
+      "status": "pending",
+      "error": null
+    },
+    {
+      "source": "web-knitwear",
+      "index": 20,
+      "query": "ищем цех трикотаж одежда пошив партия Россия Москва",
+      "status": "pending",
+      "error": null
+    },
+    {
+      "source": "web-knitwear",
+      "index": 21,
+      "query": "разместим заказ трикотаж одежда пошив партия Россия Москва",
+      "status": "pending",
+      "error": null
+    }
+  ],
+  "direct_sources": [
+    {
+      "source": "bee-orders",
+      "kind": "platform_orders",
+      "jobs": [
+        {
+          "status": "pending",
+          "attempts": 0,
+          "error": null
+        }
+      ],
+      "health": null
+    },
+    {
+      "source": "fl-projects-rss",
+      "kind": "rss",
+      "jobs": [
+        {
+          "status": "pending",
+          "attempts": 0,
+          "error": null
+        }
+      ],
+      "health": null
+    },
+    {
+      "source": "freelance-ua-rss",
+      "kind": "rss",
+      "jobs": [
+        {
+          "status": "pending",
+          "attempts": 0,
+          "error": null
+        }
+      ],
+      "health": null
+    },
+    {
+      "source": "uk-public-tenders",
+      "kind": "uk_ocds",
+      "jobs": [
+        {
+          "status": "pending",
+          "attempts": 0,
+          "error": null
+        }
+      ],
+      "health": null
+    }
+  ],
+  "all_job_statuses": {
+    "pending": 42,
+    "done": 6
+  },
+  "failed_job_errors": {},
+  "candidate_statuses": {
+    "pending": 14,
+    "rejected": 3
+  }
+}

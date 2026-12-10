@@ -1,6 +1,7 @@
 from alembic import context
 from orders_sender.db import engine
 from orders_sender.models import Base
+import leads.models  # Register the search queue in Alembic metadata.
 
 def run(connection):
     context.configure(connection=connection, target_metadata=Base.metadata)

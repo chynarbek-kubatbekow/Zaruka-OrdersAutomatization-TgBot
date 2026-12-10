@@ -1,0 +1,90 @@
+{
+  "checked_at_utc": "2026-12-08T12:11:30.040098+00:00",
+  "results": [
+    {
+      "source": "bee-orders",
+      "kind": "platform_orders",
+      "url": "https://bee-online.ru/orders",
+      "all_original_links_in_public_index": true,
+      "ok": true,
+      "candidates": 10,
+      "unknown_dates": 10,
+      "fresh_dates": 0,
+      "malformed": 0,
+      "coverage_limited": false,
+      "example_urls": [
+        "https://bee-online.ru/orders/3319",
+        "https://bee-online.ru/orders/3318",
+        "https://bee-online.ru/orders/3317"
+      ]
+    },
+    {
+      "source": "fl-projects-rss",
+      "kind": "rss",
+      "url": "https://www.fl.ru/rss/all.xml",
+      "ok": true,
+      "candidates": 0,
+      "unknown_dates": 0,
+      "fresh_dates": 0,
+      "malformed": 0,
+      "coverage_limited": false,
+      "example_urls": []
+    },
+    {
+      "source": "freelance-ua-rss",
+      "kind": "rss",
+      "url": "https://freelance.ua/orders/rss",
+      "ok": true,
+      "candidates": 0,
+      "unknown_dates": 0,
+      "fresh_dates": 0,
+      "malformed": 0,
+      "coverage_limited": false,
+      "example_urls": []
+    },
+    {
+      "source": "uk-public-tenders",
+      "kind": "uk_ocds",
+      "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
+      "ok": true,
+      "candidates": 0,
+      "unknown_dates": 0,
+      "fresh_dates": 0,
+      "malformed": 0,
+      "coverage_limited": false,
+      "example_urls": []
+    },
+    {
+      "source": "sew-specific-extractor",
+      "ok": true,
+      "url": "https://sew.ooo/projects/woman/zapros-na-poshiv-platev",
+      "content_chars": 235,
+      "unknown_date": true,
+      "supplier_comment_marker_absent": true
+    },
+    {
+      "source": "web-dresses",
+      "kind": "live_search",
+      "ok": true,
+      "query_index": 24,
+      "query": "ищем цех женские платья пошив партия Россия Санкт-Петербург",
+      "urls": [
+        "https://chinatoday.ru/products/odezhda-iz-kitaya/zhenskaya-odezhda",
+        "https://optlist.ru/tenders/produkty-optom",
+        "https://www.instagram.com/p/Dgp-zW0EY93",
+        "https://tongbao.ru/solutions/alibaba",
+        "https://www.wildberries.co.il/ru/catalog/250111610/detail.aspx",
+        "https://www.instagram.com/reel/Dgpae_BC5Ue",
+        "https://www.avito.ru/ufa/predlozheniya_uslug/bytovye_uslugi/poshiv_i_remont_odezhdy-ASgBAgICAkSYC7CfAZwL5p8B/category-uslugi-shvei"
+      ]
+    },
+    {
+      "source": "web-knitwear",
+      "kind": "live_search",
+      "ok": true,
+      "query_index": 12,
+      "query": "келісімшартпен тігу қажет трикотаж киім Қазақстан Алматы",
+      "urls": []
+    }
+  ]
+}

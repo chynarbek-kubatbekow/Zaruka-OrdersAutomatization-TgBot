@@ -1,0 +1,28 @@
+{
+  "checked_date_bishkek": "2026-12-10",
+  "deployment_state": "READY",
+  "health_http_status": 200,
+  "readiness_http_status": 503,
+  "database_connection_checks": {
+    "pooled": "OperationalError: quota",
+    "direct": "OperationalError: quota"
+  },
+  "telegram_webhook": {
+    "registered": true,
+    "pending_updates": 0,
+    "delivery_error_present": false
+  },
+  "neon_console_observation": {
+    "project": "zaruka",
+    "plan": "Free",
+    "banner": "Limit reached Monthly network transfer allowance used (5 GB)",
+    "network_transfer_gb_displayed": 5.54,
+    "network_transfer_allowance_gb": 5,
+    "allowance_reset_at_utc": "2027-01-01T00:00:00Z",
+    "compute_status_displayed": "ENDPOINT INACTIVE"
+  },
+  "root_cause": "Neon monthly network transfer allowance exhausted; database connections refused, preventing search and command processing.",
+  "restored": false,
+  "billing_changes_made": false,
+  "traffic_source": "Not measured while database unavailable. Repeated fuzzy deduplication reads of up to 500 recent records are a code-level investigation candidate, not a confirmed breakdown of usage."
+}

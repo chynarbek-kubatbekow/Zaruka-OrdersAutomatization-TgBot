@@ -2,5 +2,5 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "python manage.py collectstatic --noinput",
   "functions": {"app.py": {"maxDuration": 60}},
-  "crons": [{"path": "/api/jobs/outbox", "schedule": "0 0 * * *"}]
+  "crons": [{"path": "/api/jobs/leads/tick", "schedule": "0 0 * * *"}]
 }

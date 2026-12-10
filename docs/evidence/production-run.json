@@ -1,0 +1,168 @@
+{
+  "checked_at_utc": "2026-12-08T13:40:36.338342+00:00",
+  "run_id": "d09873269062446b92dcd3516b47ecf7",
+  "start_utc": "2026-12-08T12:19:19.583272+00:00",
+  "reported": true,
+  "report_delivery": "sent",
+  "web_query_count": 12,
+  "rotation_matches_saved_jobs": true,
+  "web_statuses": {
+    "done": 12
+  },
+  "web_queries": [
+    {
+      "source": "tavily-discovery",
+      "index": 4,
+      "query": "garment manufacturing orders buyer requests sewing",
+      "status": "done",
+      "error": null
+    },
+    {
+      "source": "tavily-discovery",
+      "index": 3,
+      "query": "швейные заказы Кыргызстан Казахстан заказчик",
+      "status": "done",
+      "error": null
+    },
+    {
+      "source": "web-dresses",
+      "index": 24,
+      "query": "ищем цех женские платья пошив партия Россия Санкт-Петербург",
+      "status": "done",
+      "error": null
+    },
+    {
+      "source": "web-dresses",
+      "index": 25,
+      "query": "разместим заказ женские платья пошив партия Россия Санкт-Петербург",
+      "status": "done",
+      "error": null
+    },
+    {
+      "source": "web-trousers",
+      "index": 31,
+      "query": "нужен производитель женские брюки пошив партия Казахстан Алматы",
+      "status": "done",
+      "error": null
+    },
+    {
+      "source": "web-trousers",
+      "index": 32,
+      "query": "ищем цех женские брюки пошив партия Узбекистан Ташкент",
+      "status": "done",
+      "error": null
+    },
+    {
+      "source": "web-suits",
+      "index": 39,
+      "query": "нужен производитель женские костюмы пошив партия Беларусь Минск",
+      "status": "done",
+      "error": null
+    },
+    {
+      "source": "web-suits",
+      "index": 38,
+      "query": "требуется контрактный пошив женские костюмы пошив партия Беларусь Минск",
+      "status": "done",
+      "error": null
+    },
+    {
+      "source": "web-knitwear",
+      "index": 12,
+      "query": "келісімшартпен тігу қажет трикотаж киім Қазақстан Алматы",
+      "status": "done",
+      "error": null
+    },
+    {
+      "source": "web-shirts",
+      "index": 5,
+      "query": "разместим заказ рубашки блузки пошив партия Кыргызстан Бишкек",
+      "status": "done",
+      "error": null
+    },
+    {
+      "source": "web-shirts",
+      "index": 6,
+      "query": "тигүүгө заказ беребиз рубашка Кыргызстан Бишкек",
+      "status": "done",
+      "error": null
+    },
+    {
+      "source": "web-knitwear",
+      "index": 13,
+      "query": "kontrakt asosida tikish kerak trikotaj kiyim O‘zbekiston Toshkent",
+      "status": "done",
+      "error": null
+    }
+  ],
+  "direct_sources": [
+    {
+      "source": "bee-orders",
+      "kind": "platform_orders",
+      "jobs": [
+        {
+          "status": "done",
+          "attempts": 1,
+          "error": null
+        }
+      ],
+      "health": "active"
+    },
+    {
+      "source": "fl-projects-rss",
+      "kind": "rss",
+      "jobs": [
+        {
+          "status": "done",
+          "attempts": 1,
+          "error": null
+        }
+      ],
+      "health": "active"
+    },
+    {
+      "source": "freelance-ua-rss",
+      "kind": "rss",
+      "jobs": [
+        {
+          "status": "done",
+          "attempts": 1,
+          "error": null
+        }
+      ],
+      "health": "active"
+    },
+    {
+      "source": "uk-public-tenders",
+      "kind": "uk_ocds",
+      "jobs": [
+        {
+          "status": "done",
+          "attempts": 1,
+          "error": null
+        }
+      ],
+      "health": "active"
+    }
+  ],
+  "all_job_statuses": {
+    "failed": 107,
+    "done": 123
+  },
+  "failed_job_errors": {
+    "fetch:source_response_limit": 3,
+    "assess:http_429": 86,
+    "fetch:robots_disallowed": 10,
+    "fetch:source_http_439": 2,
+    "fetch:source_http_410": 1,
+    "fetch:source_http_403": 1,
+    "fetch:processing_error": 3,
+    "fetch:source_robots_unavailable": 1
+  },
+  "candidate_statuses": {
+    "failed": 55,
+    "undated": 21,
+    "expired": 1,
+    "rejected": 2
+  }
+}

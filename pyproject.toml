@@ -1,3 +1,41 @@
+[project]
+name = "zaruka-tgbot"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi==0.135.1",
+  "httpx==0.28.1",
+  "SQLAlchemy==2.0.45",
+  "psycopg[binary]==3.3.3",
+  "uvicorn==0.41.0",
+  "alembic==1.18.4",
+  "Django==5.2.18",
+  "djangorestframework==3.18.3",
+  "dj-database-url==3.1.2",
+  "whitenoise==6.12.0",
+  "vercel-queue==0.11.2",
+  "Telethon==1.46.0",
+]
+
+[tool.uv]
+# Keep transitive versions aligned with the reviewed requirements.lock.
+constraint-dependencies = [
+  "annotated-doc==0.0.5", "annotated-types==0.8.0", "anyio==4.16.0",
+  "asgiref==3.13.0", "certifi==2026.10.23", "click==8.5.0",
+  "greenlet==3.5.6", "h11==0.16.0", "httpcore==1.0.9", "idna==3.20",
+  "Mako==1.4.3", "MarkupSafe==3.0.4", "psycopg-binary==3.3.3",
+  "pydantic==2.14.2", "pydantic-core==2.50.2", "sqlparse==0.6.1",
+  "starlette==1.10.0", "typing-inspection==0.4.4", "typing-extensions==4.16.0",
+  "tzdata==2026.6",
+  "httpx2==2.18.0", "httpcore2==2.18.0", "python-multipart==0.0.34",
+  "vercel-headers==0.8.0", "vercel-internal-core==0.3.2", "vercel-oidc==0.12.0",
+  "truststore==0.10.5", "h2==4.4.1", "hyperframe==6.1.0", "hpack==4.2.0",
+  "pyaes==1.6.1", "rsa==4.9.1", "pyasn1==0.6.5",
+]
+
 [tool.vercel]
 # Both manage.py and app.py exist; select the combined ASGI application explicitly.
 entrypoint = "app:app"
+
+[[tool.vercel.subscribers]]
+entrypoint = "leads.queue_subscriber"

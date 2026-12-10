@@ -7,8 +7,9 @@ logging.getLogger("httpcore").setLevel(logging.WARNING)
 
 
 class TelegramError(Exception):
-    def __init__(self, retryable=False, retry_after=60):
+    def __init__(self, retryable=False, retry_after=60, ambiguous=False):
         self.retryable, self.retry_after = retryable, retry_after
+        self.ambiguous = ambiguous
 
 
 class TelegramClient:
@@ -21,8 +22,12 @@ class TelegramClient:
             with httpx.Client(timeout=httpx.Timeout(4, connect=2), follow_redirects=False) as client:
                 response = client.post(f"https://api.telegram.org/bot{self.token}/{method}", json=payload)
                 data = response.json()
-        except (httpx.HTTPError, ValueError):
+        except (httpx.ConnectError, httpx.ConnectTimeout, httpx.PoolTimeout):
             raise TelegramError(retryable=True) from None
+        except (httpx.HTTPError, ValueError):
+            # The request may already have reached Telegram; sendMessage has no
+            # idempotency key. Lead cards must not be resent blindly.
+            raise TelegramError(retryable=True, ambiguous=True) from None
         if not response.is_success or not data.get("ok"):
             code = data.get("error_code", response.status_code)
             raise TelegramError(retryable=code == 429 or code >= 500,

@@ -1,0 +1,62 @@
+{
+  "checked_at_utc": "2026-12-10T08:38:38.784Z",
+  "deployment": "dpl_3vZD1PD7mMKbRjHazDk41J6uGEYS",
+  "previous_database_history_migrated": false,
+  "previous_database_preserved": true,
+  "backend_tests": 133,
+  "django_tests": 12,
+  "/api/health": {
+    "status": 200,
+    "body": {
+      "status": "alive"
+    }
+  },
+  "/api/ready": {
+    "status": 200,
+    "body": {
+      "status": "ready"
+    }
+  },
+  "search": {
+    "jobs": {
+      "pending": 123,
+      "done": 21,
+      "running": 2
+    },
+    "candidates": {
+      "pending": 40,
+      "rejected": 3
+    },
+    "failures": {},
+    "sources": {
+      "active": 14,
+      "candidate": 4
+    },
+    "delivery": {},
+    "scheduler": {
+      "next_due": "2026-12-10T09:00:00+00:00",
+      "queued_until": "2026-12-10T10:00:00+00:00",
+      "last_tick": "2026-12-10T08:36:35.648869+00:00",
+      "last_worker": "2026-12-10T08:38:04.884304+00:00"
+    },
+    "current_run": {
+      "started_at": "2026-12-10T08:36:35.958933+00:00",
+      "jobs": {
+        "pending": 122,
+        "done": 21,
+        "running": 3
+      },
+      "candidates": {
+        "pending": 40,
+        "rejected": 3
+      },
+      "failures": {}
+    },
+    "source_cooldowns": []
+  },
+  "webhook": {
+    "registered": true,
+    "pending": 0,
+    "delivery_error": false
+  }
+}

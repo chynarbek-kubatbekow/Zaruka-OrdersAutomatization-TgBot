@@ -1,6 +1,16 @@
-# OrdersSender — основа Telegram backend
+# Zaruka — поиск заказов для швейных цехов
 
-Python 3.12+, FastAPI, Django 5.2 LTS, Django REST Framework, SQLAlchemy 2, PostgreSQL, Alembic. Webhook на Vercel, без polling и фонового процесса в памяти. Один deployment обслуживает один bot token. Это рабочий каркас для дальнейшей разработки; внешний бот и production-база ещё не подключены.
+Добавлено ядро поиска заказов с несколькими ИИ, PostgreSQL-очередью,
+фильтром свежести до 24 часов и доставкой в Telegram-группу.
+Заполните [ТРЕБОВАНИЯ_К_ЗАКАЗАМ.txt](ТРЕБОВАНИЯ_К_ЗАКАЗАМ.txt).
+Настройка источников, моделей и запуска — [docs/LEADS.md](docs/LEADS.md).
+Поиск включён администратором. Подключены Neon, Telegram webhook и Gemini.
+Облачное расписание :00 каждого часа работает через Vercel Queues; конфигурация
+и ограничения источников описаны в [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+
+Ниже — документация существующего слоя заявок и платежей.
+
+Python 3.12+, FastAPI, Django 5.2 LTS, Django REST Framework, SQLAlchemy 2, PostgreSQL, Alembic. Webhook на Vercel, без polling и фонового процесса в памяти. Один deployment обслуживает один bot token. Production использует Neon PostgreSQL.
 
 Добавлен веб-слой: `/admin/` и закрытый API `/api/v1/` для сотрудников. Django читает те же заявки и платежи; инструкции, настройки и границы миграций — в [docs/DJANGO.md](docs/DJANGO.md).
 
@@ -15,7 +25,7 @@ Python 3.12+, FastAPI, Django 5.2 LTS, Django REST Framework, SQLAlchemy 2, Post
 - Inbox дедупликация `update_id`, уникальные платёжные charge ID и booking ID, транзакции, блокировки строк, audit изменений.
 - Transactional outbox: изменения и исходящие сообщения записываются одной транзакцией. Таймауты HTTP, ограниченные повторы, lease для параллельных обработчиков, отдельный защищённый обработчик доставки.
 - Ограничение обычных действий: 1/сек на пользователя, до 3 незавершённых заявок; платежные события не отбрасываются этим ограничением.
-- `/api/health` проверяет запуск приложения; `/api/ready` проверяет подключение и наличие основной таблицы.
+- `/api/health` проверяет запуск приложения; `/api/ready` проверяет доступ к БД и наличие таблиц inbox, outbox и очереди поиска.
 
 ## Быстрый запуск (PowerShell)
 
@@ -53,7 +63,7 @@ python -m unittest discover -v
 6. В окружении оператора задайте `PUBLIC_BASE_URL` production-доменом. Запустите `python -m scripts.webhook set`, затем `python -m scripts.webhook status`. Скрипт сохраняет накопленные обновления и не печатает токен.
 7. Production webhook должен быть доступен Telegram без Vercel login/protection. Preview deployments не регистрируйте на production-бота; для них нужен отдельный token, секрет и БД.
 
-`vercel.json` содержит ежедневный cron, совместимый с базовым расписанием Hobby. Outbox также дренируется при каждом webhook. Для оперативных повторов при отсутствии входящих сообщений вызывайте `/api/jobs/outbox` защищённым внешним scheduler чаще либо настройте cron под ваш тариф. Один запуск обрабатывает максимум 30 сообщений и не больше 45 секунд; для большой нагрузки нужен частый worker/queue.
+`vercel.json` содержит ежедневный восстановительный tick. Получасовые запуски и продолжение обработки обеспечивают отложенные Vercel Queues. Вариант частого cron для Pro сохранён отдельно в `config/vercel.pro.json`. Outbox также обрабатывается при webhook; нужны достаточные квоты провайдеров и хостинга.
 
 ## Сценарий записи
 
@@ -91,7 +101,7 @@ python -m unittest discover -v
 
 ## Проверки и пределы каркаса
 
-`python -m unittest discover -v`: 19 локальных тестов используют SQLite и fake Telegram, без списания Stars. Два дополнительных теста применяют реальную миграцию и проверяют конкурентные транзакции PostgreSQL, если задан `TEST_DATABASE_URL` (`postgresql+psycopg://...`). Они создают и удаляют только уникальную тестовую schema; нужен отдельный тестовый пользователь с правом CREATE SCHEMA. Без переменной эти тесты явно skipped. GitHub Actions поднимает отдельный PostgreSQL и запускает также эти тесты; сам удалённый CI ещё не запускался.
+`python -m unittest discover -v` запускает локальные тесты бота и ядра поиска на SQLite с fake Telegram/ИИ, без реальных платежей. Дополнительные PostgreSQL-тесты проверяют конкурентные транзакции, общую очередь и порядок доставки, если задан `TEST_DATABASE_URL` (`postgresql+psycopg://...`). Они создают и удаляют только уникальную тестовую schema; нужен отдельный тестовый пользователь с правом CREATE SCHEMA. Без переменной эти тесты явно skipped. Для изолированной локальной проверки PostgreSQL на Windows доступен `python -m scripts.check_leads_postgres`. GitHub Actions также настроен на отдельный PostgreSQL; удалённый CI в этой сессии не запускался.
 
 Не проверены без внешних доступов: настоящий Telegram webhook, списание/возврат Stars, PostgreSQL deployment, конкурентные проверки на PostgreSQL и deployment Vercel. `requirements.txt` использует `requirements.lock` с точными версиями зависимостей; проверена установка в изолированное `.venv`. Хеши пакетов пока не зафиксированы. Django/DRF проверяются отдельно командами из [docs/DJANGO.md](docs/DJANGO.md).
 

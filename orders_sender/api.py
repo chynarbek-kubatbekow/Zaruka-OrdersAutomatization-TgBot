@@ -15,6 +15,10 @@ from orders_sender.services import BotService
 from orders_sender.telegram import TelegramClient
 
 logger = logging.getLogger("orders_sender")
+# Telegram's Bot API puts the credential in the URL. Never let HTTP client
+# informational request logging expose it when a hosting SDK changes log level.
+for transport_logger in ("httpx", "httpcore", "httpx2", "httpcore2"):
+    logging.getLogger(transport_logger).setLevel(logging.WARNING)
 
 
 def create_app(config=None, database=None, telegram=None):
@@ -39,6 +43,10 @@ def create_app(config=None, database=None, telegram=None):
         _, db_engine, _ = dependencies()
         with db_engine.connect() as connection:
             connection.execute(text("SELECT update_id FROM inbox LIMIT 1"))
+            connection.execute(text("SELECT expires_at, depends_on FROM outbox LIMIT 1"))
+            connection.execute(text("SELECT id FROM lead_jobs LIMIT 1"))
+            connection.execute(text("SELECT record_id, reply_available FROM lead_candidates LIMIT 1"))
+            connection.execute(text("SELECT id FROM lead_records LIMIT 1"))
         return {"status": "ready"}
 
     @app.post("/api/telegram/webhook")
@@ -53,13 +61,17 @@ def create_app(config=None, database=None, telegram=None):
             if len(raw) > 65536:
                 return JSONResponse({"error": "payload_too_large"}, status_code=413)
         try:
-            update = Update.model_validate(json.loads(raw))
+            decoded = json.loads(raw)
+            update = Update.model_validate(decoded)
         except (ValueError, ValidationError, RecursionError):
             return JSONResponse({"error": "invalid_update"}, status_code=400)
         # Synchronous SQL/HTTP work runs off the ASGI event loop.
         from starlette.concurrency import run_in_threadpool
 
         def process():
+            from leads.telegram import receive
+            if receive(db_engine, decoded):
+                return {"ok": True}
             with Session(db_engine) as db, db.begin():
                 result = BotService(db, cfg, update.update_id).handle(update)
             if isinstance(result, dict):
@@ -82,4 +94,6 @@ def create_app(config=None, database=None, telegram=None):
             return JSONResponse({"error": "unauthorized"}, status_code=401)
         return {"delivered": drain(db_engine, client, limit=30, budget=45)}
 
+    from leads.routes import router
+    app.include_router(router(dependencies))
     return app

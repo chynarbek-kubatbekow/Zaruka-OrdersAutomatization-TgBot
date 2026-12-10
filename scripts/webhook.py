@@ -19,7 +19,7 @@ def main():
             if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password or parsed.path or parsed.query or parsed.fragment:
                 raise ValueError("PUBLIC_BASE_URL must be a bare HTTPS origin")
             client.call("setWebhook", {"url": f"{base}/api/telegram/webhook", "secret_token": cfg.webhook_secret,
-                                      "allowed_updates": ["message", "pre_checkout_query"], "max_connections": 10,
+                                      "allowed_updates": ["message", "channel_post", "pre_checkout_query"], "max_connections": 10,
                                       "drop_pending_updates": False})
             print("Webhook registered; pending updates preserved.")
         else:
